@@ -191,6 +191,14 @@
     {
       "symbol": "DASHUSDT",
       "enabled": true
+    },
+    {
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "enabled": true
+    },
+    {
+      "symbol": "ZROUSDT",
+      "enabled": true
     }
   ]
 }
